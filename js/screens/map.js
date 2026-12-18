@@ -66,7 +66,7 @@
     let items = [];
     let saveTimer = 0;
 
-    const WORLD_W = 2600;
+    const WORLD_W = 4200;
     let cam = 0, panning = false, panX = 0, panCam = 0;
     const maxCam = () => Math.max(0, WORLD_W - App.VW);
     const clampCam = () => { cam = U.clamp(cam, 0, maxCam()); };
@@ -79,9 +79,9 @@
 
     const TRASH = { x: 1512, y: 918, r: 58 };
     const POOL = { x: 270, y: 858, rx: 210, ry: 68 };
-    const TREE = { x: 1300, base: 952 };
-    const FIRE = { x: 2300, y: 884 };
-    const STUMPS = [{ x: 2116, y: 906 }, { x: 2480, y: 906 }];
+    const TREE = { x: 2100, base: 952 };
+    const FIRE = { x: 3900, y: 884 };
+    const STUMPS = [{ x: 3716, y: 906 }, { x: 4080, y: 906 }];
 
     const SPOTS = [
       { x: TREE.x - 136, y: 560 }, { x: TREE.x + 168, y: 606 }, { x: TREE.x - 104, y: 688 },
@@ -837,11 +837,18 @@
         ctx.restore();
       };
       smallTree(620, 672, 0.62);
-      smallTree(1840, 692, 0.7);
+      smallTree(1480, 692, 0.70);
+      smallTree(2680, 664, 0.58);
+      smallTree(3340, 686, 0.66);
       bush(880, 664, 38);
       bush(1640, 672, 42);
-      bush(2020, 654, 36);
+      bush(2360, 654, 36);
+      bush(2960, 676, 44);
+      bush(3180, 658, 34);
+      bush(3560, 668, 40);
       bush(520, 900, 44);
+      bush(1980, 912, 38);
+      bush(3020, 906, 42);
 
       // цветы
       if (S.flowers > 0) {
